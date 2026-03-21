@@ -1,0 +1,36 @@
+.nav{
+    background-color: rgb(91, 91, 120);
+    height: 80px;
+    width: 100%;
+}
+.ml{
+    text-align: center;
+}
+.div1{
+    background-color: pink;
+    height: 420px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    margin: 0 auto;
+    place-items: center;
+    
+}
+.cardmain{
+    margin: 0 auto;
+    padding: 30px;
+    height: 350px;
+    background-color: #fff;
+    border: 2px solid black;
+
+}
+img{
+    width: 100%;
+}
+
+#div2{
+    background-color: rgb(203, 96, 113);
+    height: 100px;
+    width: 100%;
+    text-align: end;
+}

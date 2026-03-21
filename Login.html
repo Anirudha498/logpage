@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Page</title>
+    <link rel="stylesheet" href="Login.css">
+</head>
+<body>
+
+<div class="login-card">
+    <div class="logo">📘 EdTech</div>
+
+    <h2>Welcome back</h2>
+    <p>Please enter your detail to sign in.</p>
+
+    <button class="google-btn">
+        <img 
+            src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Logo_2013_Google.png" 
+            alt="google">
+        Continue with Google
+    </button>
+
+    <div class="or">OR</div>
+
+    <label>E-Mail Address</label>
+    <input type="email" placeholder="Enter your email">
+
+    <label>Password</label>
+
+    <div class="password-box">
+        <input 
+            type="password" 
+            id="password"
+            placeholder="Enter your password">
+        <span class="toggle-password" onclick="togglePassword()">
+            👁
+        </span>
+    </div>
+
+    <div class="options">
+        <div>
+            <input type="checkbox"> Remember me
+        </div>
+        <a href="#"><u>Forgot password?</u></a>
+    </div>
+
+    <button class="sign-btn">Sign In</button>
+
+    <div class="signup">
+        Don't have an account yet? <a href="./Signin.html">Sign up</a>
+    </div>
+</div>
+
+
+<script>
+function togglePassword() {
+    var password = document.getElementById("password");
+    var eye = document.querySelector(".toggle-password");
+
+    if (password.type === "password") {
+        password.type = "text";
+        eye.style.color = "black";   // Black when visible
+    } else {
+        password.type = "password";
+        eye.style.color = "#007bff"; // Blue when hidden
+    }
+}
+</script>
+
+</body>
+</html>

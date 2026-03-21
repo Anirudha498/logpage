@@ -1,0 +1,192 @@
+.nav{
+    background-color: rgb(227, 227, 195);
+    height: 100px;
+    width: 100%;
+    text-align: center;
+    place-content: center;
+}
+.hero{
+    background-color: rgb(172, 172, 241);
+    height: 200px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    margin: auto;
+    
+    
+   
+   
+}
+.box1{
+    background-color: #fff;
+    height:190px ;
+    width: 40%;
+    margin: left;
+    margin: auto;
+     box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+     text-align: center;
+    place-content: bottom;
+    background-size: cover;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkJ81k4VZqJPEhwVUmCuIlmizwqujSpPDMeA&s);
+}
+.box1_2{
+    background-color: #fff;
+    height:190px ;
+    width: 40%;
+    margin: left;
+    margin: auto;
+     box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+     text-align: center;
+    place-content: bottom;
+    background-size: cover;
+    background-image: url(https://png.pngtree.com/template/20220330/ourlarge/pngtree-orange-simple-and-atmospheric-women-s-clothing-autumn-and-winter-fashion-image_906464.jpg);
+}
+.box1_3{
+    background-color: #fff;
+    height:190px ;
+    width: 40%;
+    margin: left;
+    margin: auto;
+     box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+     text-align: center;
+    place-content: bottom;
+    background-size: cover;
+    background-image: url(https://gogirgit.com/cdn/shop/collections/men-printed-tshirt-gogirgit.png?v=1667813314);
+}
+.box1_4{
+    background-color: #fff;
+    height:190px ;
+    width: 40%;
+    margin: left;
+    margin: auto;
+     box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+     text-align: center;
+    place-content: bottom;
+    background-size: cover;
+    background-image: url(https://www.shutterstock.com/image-vector/banner-design-cozy-armchair-chair-600w-2480242009.jpg);
+}
+.box1_5{
+    background-color: #fff;
+    height:190px ;
+    width: 40%;
+    margin: left;
+    margin: auto;
+     box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+     text-align: center;
+    place-content: bottom;
+    background-size: contain;
+    background-image: url(https://www.shutterstock.com/image-vector/vector-illustration-realistic-silver-color-260nw-2199658821.jpg);
+}
+.box2{
+    background-color: #fff;
+    height:150px ;
+    width: 90%;
+    margin: left;
+    margin: auto;
+     box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+     background-size: cover;
+     background-image: url(https://5.imimg.com/data5/SELLER/Default/2024/9/447954506/TQ/ZD/LM/3121919/cotton-boy-baby-party-wear-dress-set.jpeg);
+
+}
+.box2_2_2{
+    background-color: #fff;
+    height:150px ;
+    width: 90%;
+    margin: left;
+    margin: auto;
+     box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+     background-size: cover;
+     background-image: url(https://www.shutterstock.com/image-vector/ad-banner-design-kids-clothes-260nw-2191568211.jpg);
+
+}
+.box2_2{
+    background-color: #fff;
+    height:150px ;
+    width: 90%;
+    margin: left;
+    margin: auto;
+     box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+     background-size: cover;
+     background-image: url(https://rmkv.com/cdn/shop/articles/rmkv-silk-sarees-model-blog-banner.jpg?v=1726644370);
+
+}
+.box2_2-2{
+    background-color: #fff;
+    height:150px ;
+    width: 90%;
+    margin: left;
+    margin: auto;
+     box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+     background-size: cover;
+     background-image: url(https://png.pngtree.com/template/20211025/ourmid/pngtree-e-commerce-womens-shoes-pink-three-dimensional-banner-image_663587.jpg);
+
+}
+.box2_3{
+    background-color: #fff;
+    height:150px ;
+    width: 90%;
+    margin: left;
+    margin: auto;
+     box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+     background-size: cover;
+     background-image: url(https://png.pngtree.com/template/20220330/ourmid/pngtree-new-men-s-shoes-in-spring-simple-and-fresh-poster-banner-image_904074.jpg);
+
+}
+.box2_3-3{
+    background-color: #fff;
+    height:150px ;
+    width: 90%;
+    margin: left;
+    margin: auto;
+     box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+     background-size: cover;
+     background-image: url(https://img.freepik.com/premium-psd/best-winter-jacket-men-facebook-cover-banner-design_691550-136.jpg);
+
+}
+.box2_4{
+    background-color: #fff;
+    height:150px ;
+    width: 90%;
+    margin: left;
+    margin: auto;
+     box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+     background-size: cover;
+     background-image: url(https://img.freepik.com/free-psd/sales-banner-template_23-2149397236.jpg?semt=ais_hybrid&w=740&q=80);
+
+}
+.box2_4-4{
+    background-color: #fff;
+    height:150px ;
+    width: 90%;
+    margin: left;
+    margin: auto;
+     box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+     background-size: cover;
+     background-size: contain;
+     background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRqkjm_nw1q_NCkL0ZzdWON0ZAyeUDiTG60A&s);
+}
+.box2_5{
+    background-color: #fff;
+    height:150px ;
+    width: 90%;
+    margin: left;
+    margin: auto;
+     box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+     background-size: cover;
+     background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRv-vL69RZjTDGMfLAuYUB7NrE7G8Hbo2_Ilw&s);
+
+}
+.box2_5-5{
+    background-color: #fff;
+    height:150px ;
+    width: 90%;
+    margin: left;
+    margin: auto;
+     box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+     background-size: cover;
+     background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsw605bjTv7JVK3lUMIEDj45SpBizU0FV0pw&s);
+}
+/* .kids{
+    background-color: pink;
+    text-align: top;
+} */

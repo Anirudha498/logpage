@@ -1,0 +1,199 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    /* background: white; */
+     background:linear-gradient(135deg, #f5f9ff, #ffffff);
+}
+
+/* Card */
+.login-card{
+    width:460px;              /* Increased Width */
+    padding:30px 40px;        /* Reduced Height (less padding) */
+    border-radius:18px;
+    background:#ffffff;
+    box-shadow: 
+    0 10px 25px rgba(0,0,0,0.08),
+    0 20px 50px rgba(0,0,0,0.12);
+    transition:0.3s ease;
+}
+
+.login-card:hover{
+    transform:translateY(-4px);
+    box-shadow:0 20px 45px rgba(0,0,0,0.12);
+}
+
+/* Logo */
+.logo{
+    background:#1565c0;
+    color:white;
+    text-align:center;
+    padding:8px 0;
+    width:150px;
+    margin:0 auto 20px;
+    border-radius:10px;
+    font-weight:600;
+    font-size:17px;
+}
+
+/* Heading */
+.login-card h2{
+    text-align:center;
+    font-weight:600;
+    margin-bottom:3px;
+    font-size:22px;
+    color:#111;
+}
+
+.login-card p{
+    text-align:center;
+    font-size:13px;
+    margin-bottom:18px;
+    color:#333;
+}
+
+/* Google Button */
+.google-btn{
+    width:100%;
+    background:#f5f5f5;
+    border:none;
+    padding:11px;
+    border-radius:25px;
+    font-weight:500;
+    cursor:pointer;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:8px;
+    margin-bottom:15px;
+    transition:0.3s;
+}
+
+.google-btn:hover{
+    background:#eaeaea;
+    transform:scale(1.02);
+}
+
+.google-btn img{
+    width:40px;
+}
+
+/* OR */
+.or{
+    text-align:center;
+    margin:10px 0;
+    font-size:12px;
+    color:#888;
+}
+
+/* Labels */
+label{
+    font-size:13px;
+    font-weight:500;
+    color:#444;
+}
+
+/* Input */
+input{
+    width:100%;
+    padding:11px 16px;
+    border-radius:25px;
+    margin:8px 0 14px;
+    border:1px solid #e0e0e0;
+    outline:none;
+    transition:0.3s;
+}
+
+input:focus{
+    border-color:#0072ff;
+    border:1px solid #1976d2;
+    box-shadow:0 0 5px rgba(25,118,210,0.3);
+}
+
+/* Remember + Forgot */
+.options{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    font-size:12px;
+    margin-bottom:15px;
+}
+
+.options input{
+    width:auto;
+    margin-right:5px;
+}
+
+.options a{
+    text-decoration:none;
+    color:#0072ff;
+    font-weight:500;
+}
+
+/* Sign Button */
+.sign-btn{
+    width:100%;
+    padding:11px;
+    border:none;
+    border-radius:22px;
+    background:#1976d2;
+    color:white;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.sign-btn:hover{
+    transform:scale(1.02);
+    box-shadow:0 8px 18px rgba(0,114,255,0.3);
+}
+
+/* Bottom text */
+.signup{
+    text-align:center;
+    font-size:13px;
+    margin-top:14px;
+    color:#555;
+}
+
+.signup a{
+    text-decoration:none;
+    font-weight:600;
+    color:#1976d2;
+}
+
+/* Password Box */
+.password-box{
+    position:relative;
+    width:100%;
+}
+
+.password-box input{
+    width:100%;
+    padding-right:45px;   /* Space for icon */
+}
+
+.toggle-password{
+    position:absolute;
+    right:15px;
+    top:50%;
+    transform:translateY(-50%);
+    cursor:pointer;
+    font-size:18px;
+    color:#555;
+}
+
+.toggle-password:hover{
+    /* color:#1976d2; */
+    opacity: 1;
+}
+
+
